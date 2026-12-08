@@ -1,0 +1,39 @@
+{
+  "name": "@freightbenchmarks/demurrage-calculator",
+  "version": "1.0.0",
+  "description": "Demurrage and detention (per diem) math for ocean containers: last free day, days charged, tiered daily rates and a pre-pull comparison.",
+  "license": "GPL-3.0-only",
+  "author": "Freight Benchmarks (https://freightbenchmarks.com/)",
+  "homepage": "https://freightbenchmarks.com/demurrage-calculator/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Freight-Benchmarks/demurrage-calculator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Freight-Benchmarks/demurrage-calculator/issues"
+  },
+  "main": "index.js",
+  "files": [
+    "index.js"
+  ],
+  "scripts": {
+    "test": "node test/index.test.js"
+  },
+  "keywords": [
+    "demurrage",
+    "detention",
+    "per-diem",
+    "free-time",
+    "last-free-day",
+    "container",
+    "ocean-freight",
+    "freight",
+    "shipping",
+    "logistics",
+    "import",
+    "calculator"
+  ],
+  "engines": {
+    "node": ">=16"
+  }
+}
